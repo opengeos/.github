@@ -49,6 +49,7 @@ A growing stack of pure-Rust geospatial tools: no GDAL, PROJ, or other native li
 **Libraries and command-line tools**
 
 - [terrio](https://github.com/opengeos/terrio): raster and vector data I/O ([terrio.dev](https://terrio.dev))
+- [geoai-rs](https://github.com/opengeos/geoai-rs): pure-Rust GeoAI inference (Segment Anything, DINOv2 change detection, SegFormer, CLIP/SigLIP) on GeoTIFFs and COGs ([rust.opengeoai.org](https://rust.opengeoai.org))
 - [lidar-rs](https://github.com/opengeos/lidar-rs): nested depression delineation, LiDAR gridding, and fill-and-spill inundation simulation
 - [richdem-rs](https://github.com/opengeos/richdem-rs): DEM hydrologic and terrain analysis (a Rust port of RichDEM)
 - [opera-rs](https://github.com/opengeos/opera-rs): search, visualize, and analyze NASA OPERA data (CLI, MCP, Rust, Python)
