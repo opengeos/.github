@@ -78,7 +78,6 @@ A growing stack of pure-Rust geospatial tools: no GDAL, PROJ, or other native li
 - [segment-geospatial](https://github.com/opengeos/segment-geospatial): the Segment Anything Model for geospatial data
 - [GeoAgent](https://github.com/opengeos/GeoAgent): a multimodal AI agent for geospatial analysis
 - [HyperCoast](https://github.com/opengeos/HyperCoast): hyperspectral data in coastal environments
-- [earthformer](https://github.com/opengeos/earthformer): Earth forecasting transformer
 
 **Terrain and hydrology**
 
